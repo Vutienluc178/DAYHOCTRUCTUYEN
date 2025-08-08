@@ -1,0 +1,3 @@
+# Bài 2: Chủ đề tiếp theo
+
+Nội dung sẽ được cập nhật...
